@@ -308,6 +308,22 @@ footer {
     font-weight: 600;
 }
 
+.publication-category {
+    color: #315f85;
+    font-size: 17px;
+    margin: 18px 0;
+}
+
+.publication-book {
+    padding: 10px 0 20px;
+}
+
+.publication-divider {
+    border: 0;
+    border-top: 1px solid #e2e8ee;
+    margin: 10px 0 20px;
+}
+
 @media (max-width: 650px) {
     .milestone {
         padding: 20px;
@@ -383,39 +399,16 @@ footer {
                 </p>
             </div>
 
-            <div class="panel" id="publications">
-                <h2>Publications</h2>
-                <p>
-                    For my complete list of publications, please visit
-                    my <a href="https://scholar.google.com/citations?hl=en&user=JMMW-RQAAAAJ"
-                    target="_blank" rel="noopener">Google Scholar profile</a>.
-                </p>
-            </div>
+           
+<div class="panel" id="publications">
+    <h2>Publications</h2>
 
-            <div class="panel" id="contact">
-                <h2>Contact</h2>
-                <p>
-                    For academic enquiries and collaborations, feel free to
-                    get in touch.
-                </p>
-                <p>
-                    Email: <em> ddtandel112@gmail.com </em>
-                </p>
-            </div>
+    <h3 class="publication-category">Featured Book</h3>
 
-        </section>
-    </main>
-    <!-- Featured Academic Milestone -->
-<section class="milestone">
-    <div class="milestone-heading">
-        <span class="milestone-icon">✦</span>
-        <h2>An Academic Milestone!</h2>
-    </div>
-
-    <div class="milestone-content">
+    <div class="milestone-content publication-book">
         <img
             src="book-cover.jpg"
-            alt="Cover of An Annotated Album of Elasticity Solutions"
+            alt="An Annotated Album of Elasticity Solutions"
             class="book-cover"
         >
 
@@ -432,7 +425,33 @@ footer {
             <span class="book-status">Published · 2026</span>
         </div>
     </div>
-</section>
+
+    <hr class="publication-divider">
+
+    <h3 class="publication-category">Research Publications</h3>
+
+    <p>
+        For my complete list of research publications, please visit
+        my <a href="https://scholar.google.com/citations?hl=en&user=JMMW-RQAAAAJ"
+        target="_blank" rel="noopener">Google Scholar profile</a>.
+    </p>
+</div>
+
+
+            <div class="panel" id="contact">
+                <h2>Contact</h2>
+                <p>
+                    For academic enquiries and collaborations, feel free to
+                    get in touch.
+                </p>
+                <p>
+                    Email: <em> ddtandel112@gmail.com </em>
+                </p>
+            </div>
+
+        </section>
+    </main>
+ 
     <footer>
         © <span id="year"></span> Dhananjay Tandel
     </footer>
