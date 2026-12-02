@@ -235,6 +235,97 @@ footer {
         padding: 23px;
     }
 }
+    
+/* Featured Academic Milestone */
+
+.milestone {
+    background: white;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    border-left: 4px solid #b38a42;
+}
+
+.milestone-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.milestone-heading h2 {
+    color: #17324d;
+    font-size: 21px;
+}
+
+.milestone-icon {
+    color: #b38a42;
+    font-size: 24px;
+}
+
+.milestone-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.book-cover {
+    width: 125px;
+    height: auto;
+    max-height: 185px;
+    object-fit: contain;
+    border-radius: 4px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.book-details h3 {
+    color: #17324d;
+    font-size: 19px;
+    margin-bottom: 9px;
+}
+
+.book-details p {
+    color: #687887;
+    margin-bottom: 4px;
+    font-size: 14px;
+}
+
+.book-details .book-authors {
+    color: #303b46;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.book-status {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 4px 11px;
+    background: #f5f0e5;
+    color: #8a682e;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+@media (max-width: 650px) {
+    .milestone {
+        padding: 20px;
+    }
+
+    .milestone-content {
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .book-cover {
+        width: 100px;
+    }
+
+    .book-details h3 {
+        font-size: 16px;
+    }
+}
 </style>
 </head>
 
@@ -263,6 +354,37 @@ footer {
         </div>
     </header>
 
+    
+<!-- Featured Academic Milestone -->
+<section class="milestone">
+    <div class="milestone-heading">
+        <span class="milestone-icon">✦</span>
+        <h2>An Academic Milestone!</h2>
+    </div>
+
+    <div class="milestone-content">
+        <img
+            src="book-cover.jpg"
+            alt="Cover of An Annotated Album of Elasticity Solutions"
+            class="book-cover"
+        >
+
+        <div class="book-details">
+            <h3>An Annotated Album of Elasticity Solutions</h3>
+
+            <p class="book-authors">
+                Dhananjay Tandel, Ushasi Roy, and Anindya Chatterjee
+            </p>
+
+            <p>White Falcon Publishing</p>
+            <p>Chandigarh, India · 2026</p>
+
+            <span class="book-status">Published · 2026</span>
+        </div>
+    </div>
+</section>
+
+    
     <!-- Sidebar and tab content -->
     <main class="layout">
 
